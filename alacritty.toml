@@ -24,6 +24,12 @@
 
 # import = []
 
+# live_config_reload = true | false
+# Live config reload (changes require restart)
+# Default: true
+
+general.live_config_reload = true
+
 # ipc_socket = true | false # (unix only)
 # Offer IPC using alacritty msg
 # Default: true
