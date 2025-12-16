@@ -496,7 +496,7 @@ thickness = 0.15
 [mouse]
 hide_when_typing = false
 
-[general]
+#[general]
 # Alacritty - TOML configuration file format.
 
 # DESCRIPTION
@@ -527,7 +527,7 @@ hide_when_typing = false
 # Live config reload (changes require restart)
 # Default: true
 
-live_config_reload = true
+# live_config_reload = true
 
 [terminal]
 
